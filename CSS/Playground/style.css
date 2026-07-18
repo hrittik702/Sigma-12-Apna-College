@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+#main {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background-color: black; */
+}
+
+.btn1{
+    appearance: none;
+    border : 2px solid blue;
+    border-radius: 10px;
+    background: none;
+    cursor: pointer;
+    padding: 1vw 5vw;
+    font-size: 2rem;
+    color: blue;
+    position: relative;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.btn1:hover{
+    /* background: blue; */
+    border: 2px solid black;
+    color: white;
+    transition: 0.3s all linear;
+}
+
+.btn1::before{
+    content: "";
+    background: blue;
+    width: 50%;
+    height: 100%;
+    position : absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transform: translateX(-100%);
+    transition: 0.3s ease all;
+}
+
+.btn1:hover::before{
+    transform: translateX(0);
+    transition: 0.5s all ease;
+}
+
+.btn1::after{
+    content: "";
+    background : blue;
+    width: 52%;
+    height: 100%;
+    position : absolute;
+    top: 0;
+    left: 100%;
+    z-index: -1;
+    transform: translate();
+}
+
+.btn1:hover::after{
+    transform: translateX(-99%);
+    transition: 0.5s all ease;
+}

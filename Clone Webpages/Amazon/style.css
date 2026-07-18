@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    border: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    height: 60px;
+    background-color: #131921;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.nav-logo{
+    color: #ffffff;
+    font-size: 1.2rem;
+    padding-left: px;
+}

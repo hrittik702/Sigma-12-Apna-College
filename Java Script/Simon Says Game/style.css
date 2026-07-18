@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+html,
+body {
+  width: 100%;
+}
+
+#main {
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+h1 {
+  font-size: 3rem;
+  text-align: center;
+}
+
+p {
+  font-size: 1.8rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.container {
+  width: 600px;
+  height: 600px;
+  display: grid;
+  align-content: center;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  padding: 1rem;
+  gap: 2rem;
+}
+
+.box {
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+  background: rgba(256, 100, 0, 0.1);
+  backdrop-filter: blur(1rem);
+  border: 2px solid rgb(0, 0, 0, 0.3);
+  transition: 0.3s ease all;
+  text-align: center;
+  line-height: 200px;
+}
+
+.box:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease all;
+  cursor: pointer;
+  opacity: 1;
+}
+
+.box1 {
+  background: #ff3468;
+  opacity: 0.7;
+}
+
+.box2 {
+  background: #34ff68;
+  opacity: 0.7;
+}
+
+.box3 {
+  background: #3468ff;
+  opacity: 0.7;
+}
+
+.box4 {
+  background: #ffa034;
+  opacity: 0.7;
+}
+
+#main .box:hover {
+  transform: scale(1.01);
+  transition: 0.3s ease all;
+  cursor: pointer;
+  opacity: 1;
+}
+
+nav {
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+}
+
+nav button {
+  padding: 0 1.4rem;
+  font-size: 1rem;
+  color: black;
+  appearance: none;
+  border: 2px solid rgba(10, 10, 10, 0.2);
+  background: rgba(200, 50, 100, 0.03);
+  border-radius: 100vw;
+  cursor: pointer;
+  transition: 0.3s ease all;
+}
+
+nav button:hover {
+  transform: scale(1.02);
+  transform: 0.3s ease all;
+  font-weight: 500;
+}
+
+#main .flash {
+  background-color: white;
+  transform: scale(1.05);
+  transition: 0.3s ease all;
+}

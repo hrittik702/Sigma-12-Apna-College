@@ -1,0 +1,31 @@
+body {
+  /* display: flex; */
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 400vh;
+}
+
+#container {
+  width: 98%;
+  height: 70%;
+  border: 1px solid black;
+  margin-top: 1rem;
+  border-radius: 5px;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.box {
+  height: 100%;
+  flex: 1;
+}
+
+h1{
+    cursor: pointer;
+}
+
+p {
+  text-align: center;
+}

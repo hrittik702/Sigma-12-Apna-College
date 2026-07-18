@@ -1,0 +1,32 @@
+body {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+h3 {
+  color: black;
+}
+
+h1 {
+  color: red;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(0, 255, 0);
+}
+
+button {
+  background-color: white;
+  color: blueviolet;
+}
+
+textarea {
+  background-color: black;
+  color: white;
+}
+
+p {
+  color: brown;
+  line-height: 30px;
+}

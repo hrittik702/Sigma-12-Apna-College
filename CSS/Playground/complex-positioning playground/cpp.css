@@ -1,0 +1,142 @@
+:root {
+  --background: #faf3dd;
+  --tea-green: #c8d5b9;
+  --muted-teal: #8fc0a9;
+  --tropical-teal: #68b0ab;
+  --jungle-teal: #4a7c59;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto";
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+#main {
+  width: 100%;
+  height: 100vh;
+}
+
+#sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2vw 2vw;
+  justify-content: space-between;
+  width: 17vw;
+  background-color: var(--background);
+  height: 100%;
+  position: fixed;
+  left: 0;
+  top: 0;
+  border-right: 2px solid #68b0ab5f;
+}
+
+.s-up {
+  width: 100%;
+  display: flex;
+  gap: 2vw;
+  flex-direction: column;
+  align-items: center;
+}
+
+.s-up img {
+  width: 7vw;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-shadow: -1px -1px 2px white;
+}
+
+.side-links ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1vw;
+}
+
+.side-links li {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  font-size: 1.2rem;
+  padding: 0.2vw 1vw;
+}
+
+.side-links li:hover {
+  color: black;
+  background: #8fc0a92f;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.log-out {
+  /* align-self: flex-end; */
+  justify-self: flex-end;
+  appearance: none;
+  border: none;
+  background: var(--background);
+  font-size: 1.5rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+}
+
+.log-out:hover {
+  color: black;
+  background: #8fc0a92f;
+  padding: 0 1vw;
+  border-radius: 0.5rem;
+}
+
+.log-out i {
+  font-size: 2rem;
+  margin-right: 1vw;
+}
+
+nav {
+  display: flex;
+  padding: 0.5rem 3rem;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--background);
+  width: 83vw;
+  position: sticky;
+  left: 17vw;
+  top: 0;
+  border-bottom: 2px solid #68b0ab5f;
+}
+
+nav h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+
+nav i {
+  font-size: 1.5rem;
+}
+
+.nav-right input[type="text"] {
+  appearance: none;
+  border: 2px solid grey;
+  border-radius: 100vw;
+  padding: 0.1vw 1vw;
+
+}

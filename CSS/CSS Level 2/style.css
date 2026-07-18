@@ -1,0 +1,54 @@
+/* Ques 1 */
+#mainTopic {
+  color: blue;
+}
+
+/* Ques 2 */
+* {
+  /* align-items: center;
+  justify-content: center; */
+  text-align: center;
+}
+
+/* Ques 3 */
+h1,
+h3,
+h5 {
+  font-family: Georgia;
+}
+
+/* Ques 4 */
+.para {
+  color: white;
+  background-color: cornflowerblue;
+}
+
+/* Ques 5 */
+div button {
+  color: azure;
+  background: purple;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+/* Ques 6 */
+div button:hover {
+  color: blue;
+  background-color: yellow;
+}
+
+/* Ques 7 */
+.para p:nth-of-type(2n + 1) {
+  color: yellow;
+}
+
+/* Ques 8*/
+h1::first-letter {
+  color: red;
+}
+
+/* Ques 9 */
+div input[type="checkbox"]:checked + label {
+  color: green;
+  font-weight: 700;
+}

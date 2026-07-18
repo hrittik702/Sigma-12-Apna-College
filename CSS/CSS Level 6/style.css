@@ -1,0 +1,75 @@
+* {
+  font-family: "Gilroy";
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.grid-container {
+  display: grid;
+  width: 800px;
+  height: 400px;
+  background-color: black;
+  border-radius: 20px;
+  padding: 20px;
+  /* grid-template-rows: auto auto auto;
+    grid-template-columns: auto auto auto auto; */
+  /* align-items: center;
+  justify-content: center; */
+  align-content: center;
+  grid-template-rows: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
+  /* row-gap: 10px;
+  column-gap: 10px; */
+  grid-gap: 20px;
+  border: 2px solid black;
+}
+
+.boxes {
+  /* width: 70px;
+  height: 70px; */
+  border-radius: 19px;
+  border: 2px solid white;
+  background-color: green;
+  text-align: center;
+  /* justify-items: center;
+  align-items: center; */
+  place-items: center;
+  animation: rainbow 7s ease-in 0s infinite alternate;
+}
+
+@keyframes rainbow {
+    0%{
+        background-color: violet;
+    }
+    17%{
+        background-color: indigo;
+    }
+    34%{
+        background-color: blue;
+    }
+    51%{
+        background-color: green;
+    }
+    68%{
+        background-color: yellow;
+    }
+    85%{
+        background-color: orange;
+    }
+    100%{
+        background-color: red;
+    }
+    
+}
+
+.add {
+  /* grid-row-start: 2;
+    grid-row-end: 4; */
+  grid-row: 2/4;
+  grid-column: 4/5;
+}
