@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Technology Lab</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="main">
+      <h1>Student Registration Form</h1>
+      <form action="/send">
+        <input type="text" placeholder="Enter your Name" />
+        <br />
+        <input type="password" placeholder="Enter your password" />
+        <br />
+        <span>Gender : </span>
+        <input type="radio" name="Gender" /> <span>Male</span> <input type="radio" name="Gender" />
+        <span>Female</span>
+        <br>
+        <span>Hobbies</span>
+        <input type="checkbox" /> <span>Reading</span> <input type="checkbox" /> <span>Music</span>
+        <input type="checkbox" /> <span>Sports</span>
+        <br />
+        <span>Department : </span>
+        <select name="Department">
+          <option value="it" selected>Information Technology</option>
+          <option value="it">Civil Engineering</option>
+          <option value="it">Electrical Engineering</option>
+        </select>
+        <br />
+        <span>Date of Birth : </span>
+        <input type="date" name="dob" />
+        <br />
+        <span>Address</span>
+        <textarea name="" id=""></textarea>
+        <br /><span>Email : </span>
+        <input type="email" />
+      </form>
+    </div>
+  </body>
+</html>

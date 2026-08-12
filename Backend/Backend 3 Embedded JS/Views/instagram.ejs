@@ -1,0 +1,26 @@
+<%- include("includes/header.ejs") %>
+  <body>
+    <div id="main">
+      <header>
+        <div id="pic">Pic</div>
+        <p><%=data.name%></p>
+        <button class="btns">Follow</button>
+        <button class="btns">Message</button>
+      </header>
+      <main>
+        <p>Followers : <%=data.followers%> &nbsp; &nbsp; &nbsp; &nbsp; Following : <%= data.following %></p>
+      </main>
+      <hr>
+      <div id="post">
+        <div class="post-cards">
+          <% for(post of data.posts) { %>
+          <img src="<%= post.image %>" alt=""> 
+          <!-- <p>Likes : <%= post.likes %> &nbsp; &nbsp; Comments : <%= post.comments %></p -->
+          <% } %> 
+        </div>
+      </div>
+    </div>
+    <%- include("includes/footer.ejs") %>
+    <script src="/script.js"></script>
+  </body>
+</html>

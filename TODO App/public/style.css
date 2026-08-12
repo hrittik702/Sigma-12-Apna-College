@@ -1,0 +1,50 @@
+* {
+  font-family: roboto;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body{
+    height: 100dvh;
+    width: 100vw;
+}
+img {
+  height: 50px;
+  padding: 0.5rem;
+}
+nav {
+  padding: 1rem 3rem;
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  justify-content: center;
+}
+
+#content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+  padding: 0 0 0 1rem;
+}
+
+#main{
+    width: 100%;
+}
+
+#tasks{
+    height: 600px;
+    width: 600px;
+    padding: 1.5rem 2rem;
+    border: 1px solid  grey;
+    background: rgb(247, 247, 247);
+    margin: 2rem;
+    border-radius: 10px;
+}
+
+#tasks p{
+    font-size: 1.2rem;
+    font-weight: 400;
+}

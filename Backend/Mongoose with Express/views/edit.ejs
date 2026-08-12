@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Chat</title>
+  </head>
+  <body>
+    <p>Edit Chat for : <%= editChat._id %></p>
+    <p>
+      This message was sent from <i><b><%= editChat.from %></b></i> to
+      <i><b><%= editChat.to %></b></i>
+    </p>
+    <% if(editChat.updateDate) {%>
+      <p>
+      Last Edited : <%= editChat.updateDate.toString().split(" ")[4] %>
+      <%=editChat.updateDate.toString().split(" ").slice(0,3).join(" ")%>
+    </p>
+      <% } %>
+    <form method="post" action="/chats/<%= editChat._id%>/edit?_method=PUT">
+      <textarea name="newMsg" cols="40" rows="5"><%= editChat.message %></textarea>
+      <br /><br />
+      <button>Edit</button>
+    </form>
+  </body>
+</html>
