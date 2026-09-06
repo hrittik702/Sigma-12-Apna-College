@@ -1,4 +1,11 @@
-* {
+:root {
+  --body-bg: #22242a;
+  --font-primary: #f7f8f9;
+}
+
+*,
+*::before,
+*::after {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
@@ -6,93 +13,67 @@
   font-family: Arial, sans-serif;
 }
 
-html,
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background-color: #22242a;
-  color: white;
-  overflow: hidden;
-  height: 100%;
+  background-color: var(--body-bg);
+  color: var(--font-primary);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  position: relative;
+  justify-content: space-between;
 }
 
-#main{
-  width: 100vw;
-  height: 100vh;
-}
-
-.navbar {
-  padding: 2.5vw 1vw;
+/* ================== */
+/*        Navar       */
+/* ================== */
+nav {
   display: flex;
   color: white;
   justify-content: space-between;
-  background-color: #22242a;
+  background-color: var(--body-bg);
   align-items: center;
-  height: 46px;
+  height: 4rem;
+  width: 100%;
+  padding: 1rem 2rem;
 }
 
-.nav-all {
-  text-decoration: underline;
-  display: none;
+.nav-left {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
 }
 
-.navbar .about {
-  padding: 5px;
-  gap: 15px;
-  margin: 0px 5px 0px 15px;
-  text-align: center;
-  /* padding-right: 5px; */
-}
-
-.navbar .store {
-  padding: 5px;
-  gap: 15px;
-  text-align: center;
-  margin: 0px 5px;
-}
-
-.navbar a {
+nav a {
   text-decoration: none;
   color: #e3e3e3;
   font-size: 14px;
 }
 
-.navbar a:hover,
+nav a:hover,
 .lower-footer a:hover {
   text-decoration: underline;
 }
 
-.navbar .others {
-  height: 100%;
+.nav-right {
   display: flex;
   align-items: center;
+  gap: 2rem;
   justify-content: right;
-  /* gap: 15px; */
-  width: 100%;
 }
 
-.gmail-image a {
-  font-size: 13px;
-}
-.navbar .gmail-image {
-  display: block;
-  padding: 12px 11px 0px 0px;
-  height: 33px;
-  justify-content: space-between;
-}
-.gmail,
 .image {
   padding: 0px 0px 0px 10.5px;
 }
 
-.profile {
-  display: flex;
-  height: 48px;
-  width: 48px;
-  align-items: center;
-  justify-content: center;
-}
-
 .flask {
-  background-image: url("tube.png");
+  background-image: url('tube.png');
   width: 24px;
   height: 24px;
   background-size: cover;
@@ -105,8 +86,17 @@ body {
   background-size: cover;
 }
 
+/* ================== */
+/*         Main       */
+/* ================== */
+
+main {
+  flex: 1;
+}
+
+/* level 1 */
 .logo {
-  background-image: url("profile-icon.png");
+  background-image: url('profile-icon.png');
   height: 38px;
   width: 38px;
   background-size: cover;
@@ -115,15 +105,12 @@ body {
 .google {
   display: grid;
   width: 100%;
-  min-height: 221px;
   height: auto;
-  /* height: 221px; */
   padding: 0px 6rem;
   justify-content: center;
   align-items: end;
   position: relative;
-  /* align-items: end; */
-  /* justify-content: center; */
+  margin-top: 7rem;
 }
 
 .google-logo-holder {
@@ -134,7 +121,7 @@ body {
 }
 
 .google-logo {
-  background-image: url("google.png");
+  background-image: url('google.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -142,11 +129,11 @@ body {
   height: 92px;
 }
 
+/* level 2 */
+
 .search-bar-holder {
-  /* display: flex; */
-  height: 186px;
-  box-sizing: border-box;
-  padding: 20px 96px;
+  height: 10rem;
+  padding: 1rem 6rem;
 }
 
 .search-center {
@@ -155,8 +142,30 @@ body {
   justify-content: center;
 }
 
+.search-bar {
+  margin-top: 0.5rem;
+  height: 3.2rem;
+  width: 55%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 100vw;
+  background-color: #4d5156;
+  padding: 0.5rem 0.3rem;
+  overflow: hidden;
+}
+
+.search-bar-left,
+.search-bar-right {
+  display: flex;
+  /* flex: 1; */
+  flex-wrap: nowrap;
+  height: 100%;
+  align-items: center;
+}
+
 .plus-logo {
-  background-image: url("plus.png");
+  background-image: url('plus.png');
   background-size: cover;
   margin-left: 15px;
   width: 14px;
@@ -167,23 +176,12 @@ body {
   background-color: #4d5156;
 }
 
-.search-bar {
-  margin-top: 10px;
-  height: 52px;
-  width: 710px;
-  display: flex;
-  /* justify-content: center; */
-  align-items: center;
-  border-radius: 50px;
-  background-color: #4d5156;
-}
-
 .search-bar:hover {
   background-color: #4d5156;
 }
 
 .voice-search-mic {
-  background-image: url("microphone.png");
+  background-image: url('microphone.png');
   background-size: cover;
   margin-left: 10px;
   width: 22px;
@@ -193,7 +191,7 @@ body {
 }
 
 .google-lens {
-  background-image: url("google-lens.png");
+  background-image: url('google-lens.png');
   background-size: cover;
   margin-left: 15px;
   width: 30px;
@@ -207,13 +205,14 @@ body {
   display: flex;
   align-items: center;
   background-color: #5f6368;
-  padding: 5px;
-  height: 30px;
-  /* width: px; */
-  padding-right: px;
+  padding: 0.5rem;
+  height: 100%;
+  text-wrap: nowrap;
+  width: fit-content;
   opacity: 0.9;
   clip-path: inset(0 0 0 0 round 100px);
-  gap: 8px;
+  gap: 0.5rem;
+  margin-right: 0.3rem;
 }
 
 .ai-mode span {
@@ -222,7 +221,7 @@ body {
 
 .lens-logo {
   margin: 8px;
-  background-image: url("magnify.png");
+  background-image: url('magnify.png');
   background-size: cover;
   width: 18px;
   height: 18px;
@@ -230,14 +229,17 @@ body {
   /* background-color: #5f6368; */
 }
 
+.search-bar-left {
+  width: 100%;
+}
+
 .search-bar input {
-  /* width: 100%; */
   border: none;
-  height: 48px;
-  width: 450px;
-  margin-left: 15px;
-  line-height: 20px;
   /* border-bottom: 8px solid transparent; */
+  height: 100%;
+  margin-left: 1rem;
+  flex: 1;
+  width: 100%;
   overflow-x: hidden;
   background-color: #4d5156;
   color: #e3e3e3;
@@ -285,10 +287,6 @@ body {
   box-sizing: none;
 }
 
-.languages-offered {
-  height: 220px;
-}
-
 .upper-footer {
   height: 48px;
   display: flex;
@@ -313,9 +311,10 @@ body {
   font-size: 14px;
 }
 
-.left {
+.lower-footer-left {
   height: 100%;
   display: flex;
+  text-wrap: nowrap;
   justify-content: left;
   align-items: center;
 }
@@ -356,15 +355,8 @@ body {
     display: none;
   }
 
-  .navbar {
+  nav {
     height: 38px;
   }
 }
 
-.upper-footer {
-  color: #e3e3e3;
-}
-
-.left span:nth-child(3) {
-  width: 180px;
-}
