@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Database Relationships</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <h1 class="btn btn-dark m-3">Database Relationships</h1>
+    <% for(let user of users) {%>
+      <p class="m-3"><%=user.name%></p>
+      <p class="m-3"><%=user.address[0].location %>,<%=user.address[0].country %> </p>
+      <p class="m-3"><%=user.address[1].location %>,<%=user.address[1].country %> </p>
+    <% } %>
+      
+  </body>
+</html>

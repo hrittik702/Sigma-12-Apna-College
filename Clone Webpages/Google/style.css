@@ -68,10 +68,6 @@ nav a:hover,
   justify-content: right;
 }
 
-.image {
-  padding: 0px 0px 0px 10.5px;
-}
-
 .flask {
   background-image: url('tube.png');
   width: 24px;

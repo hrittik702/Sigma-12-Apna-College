@@ -1,0 +1,67 @@
+<head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Times New Roman', Times, serif;
+    }
+
+    html,
+    body {
+      width: 100%;
+    }
+
+    #main {
+      width: 100vw;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 1rem 10rem;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+      gap: 2rem;
+    }
+
+    .nav-left img {
+      width: 2.3rem;
+      border-radius: 50%;
+    }
+
+    nav button {
+      appearance: none;
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      border: none;
+      transition: 0.2s ease all;
+      background-color: #b92b27;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 500;
+    }
+
+    nav button:hover {
+      transform: scale(1.03);
+      transition: 0.2s ease all;
+    }
+  </style>
+</head>
+<nav>
+  <div class="nav-left">
+    <img
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYkoKuuJlEiGxR4gNowFniIbhNNiPThYsFvoh9u7u-lGdFjO0hgYvcONU&s=10"
+      alt="quora-logo"
+    />
+    <h1>Quora</h1>
+  </div>
+  <!--nav-left-->
+  <form method="GET" action="/quora/newPost">
+    <button>New Post</button>
+  </form>
+</nav>

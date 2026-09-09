@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quora new post</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .post-card {
+        padding: 1rem 10rem;
+      }
+
+      .header > input {
+        appearance: none;
+        border: 1px solid grey;
+        padding: 0.5rem 1rem;
+        border-radius: 2vw;
+      }
+
+      .header textarea {
+        padding: 0.5rem 1rem;
+        appearance: none;
+        border-radius: 0.4rem;
+      }
+
+      .header button {
+        padding: 0.3rem 1rem;
+        margin-top: 1rem;
+        appearance: none;
+        border: none;
+        border: 1px solid rgb(72, 72, 72);
+        border-radius: 1rem;
+        transition: 0.2s ease all;
+      }
+
+      .header button:hover {
+        transform: scale(1.02);
+        transition: 0.2s ease all;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="main">
+      <%- include('includes/nav.ejs') %>
+      <div class="post-card">
+        <form method="POST" action="/quora/newPost?_method=PUT">
+          <div class="header">
+            <input type="text" name="user" placeholder="Enter your username" />
+            <br />
+            <br />
+            <textarea
+              name="postMsg"
+              rows="10"
+              cols="160"
+              placeholder="Write your thoughts here..."
+            ></textarea>
+            <br />
+            <button>Post</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
